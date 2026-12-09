@@ -1,0 +1,7 @@
+Case 44 | Selenium run
+2026-12-08T14:18:25.270760433Z PASS S01_roomListShowsRatesAndCapacity
+2026-12-08T14:18:26.147671742Z PASS S02_availableRoomForFutureStay
+2026-12-08T14:18:26.814558047Z PASS S03_departureMustFollowArrival
+2026-12-08T14:18:27.682484039Z PASS S04_roomCapacityIsEnforced
+2026-12-08T14:18:28.491672679Z PASS S05_invalidEmailIsRejected
+2026-12-08T14:18:29.469932805Z PASS S06_bookingReturnsReferenceAndCorrectPrice

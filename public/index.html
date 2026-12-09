@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="Explore rooms and make a reservation at Breakwater House, the InnCheck hotel booking demo.">
+  <title>Breakwater House · Coastal stays</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/breakwater.webp" as="image">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="shell site-nav">
+    <a class="wordmark" href="./" aria-label="Breakwater House home"><span class="crest" aria-hidden="true"><i></i><i></i></span><span>Breakwater<br>House</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#rooms">Rooms</a><a href="#reserve">Reservations</a><a href="qa.html">QA dashboard</a>
+    </nav>
+    <a class="button outline nav-cta" href="#reserve">Book a stay</a>
+  </div>
+</header>
+<main id="main" class="shell">
+  <section class="hero" aria-labelledby="welcome">
+    <div class="hero-copy">
+      <p class="eyebrow">THE COASTAL GUESTHOUSE</p>
+      <h1 id="welcome">A quiet stay<br><em>by the water.</em></h1>
+      <p>Choose a room, check your dates, and reserve your stay.</p>
+      <a class="button cream" href="#rooms">Explore rooms</a>
+    </div>
+    <figure class="hero-photo">
+      <div class="photo hotel" role="img" aria-label="A limestone guesthouse and swimming pool on a rocky coast"></div>
+      <figcaption><span aria-hidden="true"></span> The Breakwater terrace</figcaption>
+    </figure>
+  </section>
+  <header class="unified-booking-header">
+    <div><p class="eyebrow">BOOK YOUR STAY</p><h2>Choose your room and reserve your dates</h2></div>
+  </header>
+  <div class="booking-layout" id="rooms">
+    <section class="rooms-pane" aria-labelledby="rooms-title">
+      <div class="section-subhead">
+        <h3 id="rooms-title" class="section-subtitle">Available rooms</h3>
+        <p class="rate-label">Nightly rates in USD</p>
+      </div>
+      <div id="room-list" class="room-grid" aria-live="polite"><p class="loading-rooms">Loading room rates…</p></div>
+    </section>
+    <aside class="booking" id="reserve" aria-labelledby="reserve-title">
+      <h3 id="reserve-title" class="section-subtitle">Complete your booking</h3>
+      <form id="booking-form" novalidate>
+        <fieldset id="booking-fields">
+          <div class="room-inputs">
+            <label>Room<select id="room" required><option value="courtyard">Courtyard Studio</option><option value="harbor">Harbor Loft</option></select></label>
+            <label>Guests<input id="guests" type="number" min="1" max="4" value="1" required></label>
+          </div>
+          <div class="split-fields">
+            <label>Arrival<input id="arrive" type="date" required></label>
+            <label>Departure<input id="depart" type="date" required></label>
+          </div>
+          <div class="split-fields guest-fields">
+            <label>Guest name<input id="name" placeholder="Full name" maxlength="90" autocomplete="name" required></label>
+            <label>Email<input id="email" placeholder="you@example.com" type="email" maxlength="160" autocomplete="email" required></label>
+          </div>
+        </fieldset>
+        <div class="estimate"><span><span id="estimate-heading">Nightly rate</span><small id="estimate-detail">Select dates to see your stay total</small></span><strong id="estimate-price">—</strong></div>
+        <div class="booking-actions"><button class="button outline" id="check" type="button">Check availability</button><button class="button primary" type="submit" id="book">Confirm booking</button></div>
+      </form>
+      <div id="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+    </aside>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="shell"><span>Breakwater House</span><p>Fictional booking demo · No payments or emails</p><a href="qa.html">InnCheck QA dashboard</a></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                     URL QUICK REFERENCE CARD                         ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🎯 YOUR PROJECT SUPPORTS 3 URL OPTIONS:
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ 1. LOCAL FIXTURE (Default ✅)                                        │
+├──────────────────────────────────────────────────────────────────────┤
+│ URL: http://127.0.0.1:8766                                           │
+│ Status: ✅ 100% passing                                              │
+│ Command: mvn test                                                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ 2. LIVE SITE (New Option ⚠️)                                         │
+├──────────────────────────────────────────────────────────────────────┤
+│ URL: https://automationintesting.online                              │
+│ Status: ⚠️ May need adjustments                                      │
+│ Command: export HOTEL_URL="https://automationintesting.online"      │
+│          mvn test                                                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ 3. ORIGINAL DEMO (Not Recommended ❌)                                │
+├──────────────────────────────────────────────────────────────────────┤
+│ URL: https://demo.automationintesting.com                            │
+│ Status: ❌ HTTP 503 previously                                       │
+│ Command: export HOTEL_URL="https://demo.automationintesting.com"    │
+│          mvn test                                                    │
+└──────────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ QUICK COMMANDS:
+
+# Use local fixture (default)
+mvn test
+
+# Use live site
+export HOTEL_URL="https://automationintesting.online" && mvn test
+
+# Use quick runner script
+./run-tests.sh local     # Local fixture (default)
+./run-tests.sh live      # Live site (with prompt)
+./run-tests.sh original  # Original demo (with prompt)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 COMPARISON:
+
+                        Local    Live    Original
+                        ─────    ────    ────────
+✅ Passing Tests         100%     ???      N/A
+⚡ Speed                 Fast     Slow     N/A
+🛡️  Reliability         High     Med      Low
+🎯 Isolation            Yes      No       No
+📝 Evidence             Full     ???      N/A
+✅ Exam Ready            YES      ???      NO
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 RECOMMENDATION: Keep local fixture (Option 1)
+
+Why?
+• Already 100% passing ✅
+• Complete evidence ✅
+• Professional approach ✅
+• Exam requirements met ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+
+• URL_CONFIGURATION.md  - Complete guide
+• LIVE_SITE_SETUP.md    - Live site analysis
+• run-tests.sh          - Quick runner
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ YOUR PROJECT IS EXAM READY WITH THE LOCAL FIXTURE ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,7 @@
+{
+  "name": "inncheck-case-44",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "cypress run --browser electron" },
+  "devDependencies": { "cypress": "15.17.0" }
+}

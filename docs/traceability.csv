@@ -1,0 +1,9 @@
+Requirement,Acceptance criterion,Selenium,Cypress,JMeter,Evidence
+REQ-01,Catalogue lists room names rates and guest capacity,S01,,JM-01,Selenium screenshot and JMeter JTL
+REQ-02,Valid date search returns room availability,S02,,JM-02,Selenium screenshot and JMeter JTL
+REQ-03,A departure date matching arrival is rejected,S03,,,Selenium screenshot
+REQ-04,Guest count does not exceed the selected room capacity,S04,,,Selenium screenshot
+REQ-05,Malformed guest email receives a validation message,S05,,,Selenium screenshot
+REQ-06,Valid reservation returns a unique-looking reference and correct computed total,S06,,JM-03,Selenium screenshot and JMeter JTL
+REQ-07,Overlapping room booking returns 409 and shows a rejection,,CY-01,,Chromium cross-check in supplied evidence
+REQ-08,Room browsing availability and validation return HTTP 200 within 2000 ms,,,JM-01 JM-02 JM-03,JMeter summary and JTL

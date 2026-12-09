@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>QA Dashboard · InnCheck</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="qa.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="shell site-nav">
+    <a class="wordmark" href="./" aria-label="Breakwater House home"><span class="crest" aria-hidden="true"><i></i><i></i></span><span>Breakwater<br>House</span></a>
+    <nav aria-label="Main navigation"><a href="./#rooms">Rooms</a><a href="./#reserve">Reservations</a><a href="qa.html" aria-current="page">QA dashboard</a></nav>
+    <a class="button outline nav-cta" href="./">Booking site</a>
+  </div>
+</header>
+<main class="shell qa" id="main">
+  <header class="qa-heading">
+    <div><p class="eyebrow">INNCHECK · STQA CASE 44</p><h1>Booking QA dashboard</h1><p>Review the evidence captured against the local Breakwater House fixture.</p></div>
+    <a class="button cream" href="/qa-report/selenium.html" target="_blank" rel="noopener">Open Extent report</a>
+  </header>
+  <p id="qa-loading" class="loading-rooms" role="status">Loading the packaged test results…</p>
+  <div id="qa-content" hidden>
+    <div id="stats" class="qa-stats"></div>
+    <div class="qa-main">
+      <section class="qa-panel">
+        <header><div><p class="eyebrow">SCENARIO RESULTS</p><h2>Test cases</h2></div><span id="test-count" class="count"></span></header>
+        <div class="filter-bar" role="group" aria-label="Filter test cases">
+          <button data-tool="All" aria-pressed="true">All</button><button data-tool="Selenium" aria-pressed="false">Selenium</button>
+          <button data-tool="JMeter" aria-pressed="false">JMeter</button><button data-tool="Cypress" aria-pressed="false">Cypress</button>
+        </div>
+        <div class="table-scroll"><table><thead><tr><th scope="col">Case</th><th scope="col">Scenario</th><th scope="col">Result</th></tr></thead><tbody id="test-rows"></tbody></table></div>
+      </section>
+      <section class="qa-panel">
+        <header><div><p class="eyebrow">LOAD TEST</p><h2>p95 response time</h2></div><a href="/qa-report/jmeter.jtl" class="small-link">Raw results</a></header>
+        <p class="chart-caption">95% of requests finished within the plotted time for each scenario.</p>
+        <div id="latency" class="latency" role="group" aria-label="JMeter 95th-percentile response time by scenario"></div>
+        <div class="axis" id="axis" aria-hidden="true"></div>
+        <p class="chart-caption chart-note">The bundled run targeted the local booking fixture.</p>
+      </section>
+    </div>
+    <section class="qa-panel evidence-panel">
+      <header><div><p class="eyebrow">FILES &amp; FINDINGS</p><h2>Evidence library</h2></div></header>
+      <div class="evidence-grid">
+        <article><span class="file-symbol" aria-hidden="true">≡</span><h3>Traceability matrix</h3><p>Map the requirements to the scenarios and evidence.</p><a class="small-link" href="/qa-report/traceability.csv">Open CSV</a></article>
+        <article><span class="file-symbol" aria-hidden="true">!</span><h3>Open draft-loss defect</h3><p>Refreshing resets an unfinished reservation.</p><a class="small-link" href="/qa-report/defect.md">View defect report</a></article>
+        <article><span class="file-symbol" aria-hidden="true">≡</span><h3>Overlap verification</h3><p>Playwright captured the rejection. The Cypress spec is included.</p><a class="small-link" href="/qa-report/overlap.png">View screenshot</a> <a class="small-link" href="/qa-report/cypress.cy.js">View spec</a></article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-foot"><div class="shell"><span>InnCheck · Case 44</span><p>Packaged test evidence</p><a href="./">Return to booking</a></div></footer>
+<script src="qa.js"></script>
+</body>
+</html>
